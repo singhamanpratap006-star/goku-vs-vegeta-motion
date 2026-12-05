@@ -1,0 +1,10 @@
+Save transparent PNG cut-outs in THIS folder (about 1200px tall, background removed).
+Goku faces RIGHT, Vegeta faces LEFT.
+
+REQUIRED (used on pages 1, 2 and the finale):
+  goku.png        vegeta.png
+OPTIONAL transformation art (page 3). If a file is missing, goku.png / vegeta.png is used instead:
+  goku-ssj.png    goku-blue.png    goku-ui.png
+  vegeta-ssj.png  vegeta-blue.png  vegeta-ego.png
+
+Until images exist, the site shows labelled placeholder frames, so everything still runs.
