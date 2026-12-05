@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAIYAN LEGENDS — The Eternal Rivalry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader"><div class="orb"></div><p class="pl-label">POWER LEVEL</p><p id="pl">0</p></div>
+
+<div class="bg"><div class="smoke s1"></div><div class="smoke s2"></div></div>
+<canvas id="fx"></canvas>
+
+<!-- PAGE 1 : THE LEGENDS -->
+<section class="page on" id="p1">
+  <div class="cam" id="cam">
+    <div class="layer" data-depth="18"><div class="auras"><div class="aura l"></div><div class="aura r"></div></div></div>
+    <div class="layer" data-depth="34">
+      <div class="char goku"><div class="art" data-name="GOKU" data-src="images/characters/goku.png"></div></div>
+      <div class="char vegeta"><div class="art" data-name="VEGETA" data-src="images/characters/vegeta.png"></div></div>
+    </div>
+    <div class="core"></div><div class="shock"></div>
+  </div>
+  <header class="hud"><h1 data-text="SAIYAN LEGENDS">SAIYAN LEGENDS</h1><p class="sub">TWO PRINCES. ONE DESTINY.</p></header>
+  <button class="cta" id="enter">ENTER THE BATTLE</button>
+</section>
+
+<!-- PAGE 2 : POWER COMPARISON -->
+<section class="page" id="p2">
+  <header class="p-head"><h2>POWER COMPARISON</h2>
+    <p class="note">All numbers are fictional fan-made ratings (0–100), not official power levels.</p></header>
+  <div class="dash">
+    <article class="card goku"><div class="art port" data-name="GOKU" data-src="images/characters/goku.png"></div>
+      <svg class="ring" viewBox="0 0 110 110"><circle class="trk" cx="55" cy="55" r="46"/><circle class="val" cx="55" cy="55" r="46"/></svg>
+      <h3>GOKU</h3><small>Blue + silver</small></article>
+    <div class="stats" id="stats"><div class="scanline"></div></div>
+    <article class="card vegeta"><div class="art port" data-name="VEGETA" data-src="images/characters/vegeta.png"></div>
+      <svg class="ring" viewBox="0 0 110 110"><circle class="trk" cx="55" cy="55" r="46"/><circle class="val" cx="55" cy="55" r="46"/></svg>
+      <h3>VEGETA</h3><small>Violet + dark</small></article>
+  </div>
+  <div class="btnrow"><button class="cta sm" id="scan">RUN POWER SCAN</button><button class="cta sm" data-go="2">TRANSFORMATIONS</button></div>
+</section>
+
+<!-- PAGE 3 : THE ULTIMATE RIVALRY -->
+<section class="page" id="p3">
+  <header class="p-head"><h2>THE ULTIMATE RIVALRY</h2></header>
+  <div class="forms" id="forms"></div>
+  <div class="btnrow"><button class="cta sm" id="finBtn">THE FINAL CLASH</button></div>
+  <div id="finale">
+    <div class="fin-art"><div class="char goku"><div class="art" data-name="GOKU" data-src="images/characters/goku.png"></div></div>
+      <div class="char vegeta"><div class="art" data-name="VEGETA" data-src="images/characters/vegeta.png"></div></div></div>
+    <div class="fin-text"><h2>RIVALS BY CHOICE.<br>LEGENDS BY DESTINY.</h2>
+      <p class="q">“One seeks the next level. The other refuses to remain behind.”</p>
+      <button class="cta sm static" id="replay">REPLAY THE EXPERIENCE</button></div>
+  </div>
+</section>
+
+<div class="tr"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="flash"></div>
+<nav class="dots" aria-label="Page progress">
+  <button data-go="0" aria-label="Page 1: The Legends" class="on"></button>
+  <button data-go="1" aria-label="Page 2: Power Comparison"></button>
+  <button data-go="2" aria-label="Page 3: The Ultimate Rivalry"></button>
+</nav>
+<button id="snd" aria-pressed="false">SOUND: OFF</button>
+<div id="cur"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
